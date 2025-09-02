@@ -1,0 +1,98 @@
+body, html {
+    margin: 0; padding: 0;
+    height: 100%; width: 100%;
+    font-family: 'Dancing Script', cursive, serif;
+    background: #f5f5f5;
+  }
+  .container {
+    height: 60vh;
+    width: 90vw;
+    margin: 4rem auto 0 auto;
+    background: #f5f5f5;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #222;
+  }
+  .message {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+  }
+  .btn-group {
+    display: flex;
+    gap: 1.2rem;
+  }
+  button {
+    position: relative;
+    padding: 0.75rem 2.2rem;
+    font-size: 1.2rem;
+    font-family: 'Dancing Script', cursive, serif;
+    border: 1px solid #c9727e;
+    background: transparent;
+    border-radius: 24px;
+    color: #c9727e;
+    cursor: pointer;
+    outline: none;
+  }
+  button:hover {
+    background: #c9727e;
+    color: white;
+  }
+
+  /*pages.htm*/
+
+  
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f2f3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 150px);
+    grid-gap: 20px;
+  }
+  
+  .card {
+    background: #fff7f7;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 120px;
+    position: relative;
+    transition: transform 0.2s;
+    cursor: pointer;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 15px;
+    background: #e57373;
+    border-radius: 6px 6px 0 0;
+  }
+  
+  .card i {
+    font-size: 32px;
+    color: #d84343;
+  }
+  
+  
